@@ -68,15 +68,6 @@ Outputs:
 - Pie (research weighted): `output/research_pie.png`
 - Pie (trending companies): `output/trending_pie.png`
 
-## Gradio UI
-
-Serve an interactive UI to render the plots on demand:
-
-```bash
-uv run serve_ui
-# Open the printed local URL in your browser
-```
-
 ## Understanding Your Crew
 
 The stock_picker_crewAI Crew is composed of multiple AI agents, each with unique roles, goals, and tools. These agents collaborate on a series of tasks, defined in `config/tasks.yaml`, leveraging their collective skills to achieve complex objectives. The `config/agents.yaml` file outlines the capabilities and configurations of each agent in your crew.
